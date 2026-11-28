@@ -1,6 +1,6 @@
 # Termoterapia API — Observabilidade
 
-## Não consegui de jeito nenhum fazer funcionar os Dashboards do Grafana, o único que funcionou foi o de taxa de erros. Mesmo usando ia não conseguio resolver esse problema.
+## Não consegui de jeito nenhum fazer funcionar os Dashboards do Grafana, o único que funcionou foi o de taxa de erros. Mesmo usando ia não consegui resolver esse problema.
 
 API REST desenvolvida com **FastAPI** e **MySQL** (`termoterapia_db`), instrumentada com **Prometheus**, **Grafana** e **Loguru** para monitoramento de métricas e registros de execução em tempo real.
 
